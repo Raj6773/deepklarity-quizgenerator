@@ -1,0 +1,36 @@
+{
+  "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+  "title": "Alan Turing",
+  "summary": "Alan Turing was a British mathematician, logician, and computer scientist who played a key role in the development of computer science.",
+  "quiz": [
+    {
+      "question": "Who was Alan Turing?",
+      "options": [
+        "A British mathematician",
+        "An American physicist",
+        "A chemist",
+        "A philosopher"
+      ],
+      "answer": "A British mathematician",
+      "difficulty": "easy",
+      "explanation": "The article introduces Alan Turing as a British mathematician."
+    },
+    {
+      "question": "What was Alan Turing famous for during World War II?",
+      "options": [
+        "Developing radar",
+        "Breaking the Enigma code",
+        "Building aircraft",
+        "Inventing the telephone"
+      ],
+      "answer": "Breaking the Enigma code",
+      "difficulty": "medium",
+      "explanation": "Wikipedia highlights his work at Bletchley Park."
+    }
+  ],
+  "related_topics": [
+    "Enigma machine",
+    "Computer science",
+    "Cryptography"
+  ]
+}

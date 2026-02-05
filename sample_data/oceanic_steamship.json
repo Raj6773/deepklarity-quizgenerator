@@ -1,0 +1,36 @@
+{
+  "url": "https://en.wikipedia.org/wiki/Oceanic_Steamship_Company",
+  "title": "Oceanic Steamship Company",
+  "summary": "Oceanic Steamship Company was an American steamship company operating in the late 19th and early 20th centuries.",
+  "quiz": [
+    {
+      "question": "What was Oceanic Steamship Company primarily associated with?",
+      "options": [
+        "Maritime transport",
+        "Aviation industry",
+        "Railway services",
+        "Automobile manufacturing"
+      ],
+      "answer": "Maritime transport",
+      "difficulty": "easy",
+      "explanation": "The article describes the company as a steamship operator."
+    },
+    {
+      "question": "Which century did the Oceanic Steamship Company operate in?",
+      "options": [
+        "18th century",
+        "19th century",
+        "21st century",
+        "17th century"
+      ],
+      "answer": "19th century",
+      "difficulty": "medium",
+      "explanation": "The summary mentions late 19th century operations."
+    }
+  ],
+  "related_topics": [
+    "Steamships",
+    "Maritime history",
+    "Transatlantic travel"
+  ]
+}
